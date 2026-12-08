@@ -926,3 +926,7 @@ VIN / модель
 → support / return case
 → operator resolution
 ```
+
+## Разработка и вклад
+
+Инструкции по локальной установке, тестам, миграциям и правилам PR находятся в [CONTRIBUTING.md](CONTRIBUTING.md).
